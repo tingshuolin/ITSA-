@@ -32,7 +32,6 @@ for (i = 0; i < c; i++)
 		if(j+1 >= r)
 		{
 			printf("%d", transpose[i][j]);
-			printf("ee");
 			break;
 		}
 		printf("%d ", transpose[i][j]);
